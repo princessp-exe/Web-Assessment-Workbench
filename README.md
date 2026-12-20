@@ -352,3 +352,7 @@ Normal startup excludes optional profiles: `juice-shop` uses `lab`; legacy `olla
 Legacy Gemini/Hugging Face/Ollama provider code is retained in the repository, but it is not used by the current automatic Groq report/confidence workflow. Do not obtain those provider keys for this local setup.
 
 </details>
+
+## QA contributors
+
+Thanks to [@chakjfo](https://github.com/chakjfo) and [@kguradillo548474](https://github.com/kguradillo548474) for contributing quality assurance to this project. See the [QA report](QA_REPORT.md#qa-acknowledgments) for acknowledgments.
