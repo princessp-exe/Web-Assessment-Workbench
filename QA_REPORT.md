@@ -30,3 +30,7 @@ Scope: current Next.js/FastAPI Workbench, local Docker deployment. Real assessor
 ## Limits
 
 Groq quota, network outages, and provider availability can still make AI guidance or confidence unavailable. Missing percentages are reported honestly. Authenticated/JavaScript-only target coverage and ownership authorization are separate from passing software tests. No new live Contnental scan, deployment setting change, or real finding decision was performed for this QA. Other browser engines were not tested. Disposable scanner containers and the private test key file were cleaned after testing.
+
+## QA acknowledgments
+
+Thanks to [@chakjfo](https://github.com/chakjfo) and [@kguradillo548474](https://github.com/kguradillo548474) for contributing quality assurance to this project.
