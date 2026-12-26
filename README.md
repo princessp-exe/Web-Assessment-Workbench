@@ -11,7 +11,7 @@ Install [Git](https://git-scm.com/downloads) and [Docker Desktop](https://docs.d
 ### 1. Download the project
 
 ```powershell
-git clone https://github.com/Cevastien/Web-Assessment-Workbench.git
+git clone https://github.com/princessp-exe/Web-Assessment-Workbench.git
 cd Web-Assessment-Workbench
 ```
 
@@ -179,7 +179,7 @@ Do not change the database password/URL after PostgreSQL initializes unless you 
 Use `"$(pwd):/workspace"` for the mount and your preferred editor:
 
 ```bash
-git clone https://github.com/Cevastien/Web-Assessment-Workbench.git
+git clone https://github.com/princessp-exe/Web-Assessment-Workbench.git
 cd Web-Assessment-Workbench
 docker run --rm -v "$(pwd):/workspace" -w /workspace python:3.12-slim python scripts/setup_local.py --demo
 nano .env
